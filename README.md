@@ -40,7 +40,7 @@ The **Real-Time Operational Dashboards & Observability** market is estimated at 
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[Grafana](https://github.com/grafana/grafana)** | <a href="https://github.com/grafana/grafana/stargazers"><img src="https://img.shields.io/github/stars/grafana/grafana?style=social&color=white" alt="Grafana Stars" /></a> | AGPL-3.0 | The de facto open-source dashboarding platform. Connects to Prometheus, Loki, Elasticsearch, PostgreSQL, and dozens of other sources. Rich panel types, templating, alerting, and a massive community dashboard library. **Best for**: general-purpose operational dashboards when you already have a metrics/logs backend. |
 | **[Netdata](https://github.com/netdata/netdata)** | <a href="https://github.com/netdata/netdata/stargazers"><img src="https://img.shields.io/github/stars/netdata/netdata?style=social&color=white" alt="Netdata Stars" /></a> | GPL-3.0 | Real-time infrastructure monitoring with **per-second granularity, zero configuration, and built-in ML anomaly detection**. Auto-discovers services and generates dashboards without manual setup. Uses ~0.5 bytes per sample with tiered retention. **Best for**: instant real-time visibility without dashboard-building effort. |
@@ -57,7 +57,7 @@ The **Real-Time Operational Dashboards & Observability** market is estimated at 
 | **[Perses](https://github.com/perses/perses)** | <a href="https://github.com/perses/perses/stargazers"><img src="https://img.shields.io/github/stars/perses/perses?style=social&color=white" alt="Perses Stars" /></a> | Apache-2.0 | Open-source dashboard specification and UI (CNCF Sandbox). PromQL-first, GitOps-native, with a React-based dashboard builder. **Best for**: cloud-native teams wanting a Prometheus-first, declarative dashboard standard. |
 | **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** | <a href="https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers"><img src="https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white" alt="VictoriaMetrics Stars" /></a> | Apache-2.0 | Fast, cost-effective, scalable time-series database with PromQL support. Includes vmui for basic dashboards. **Best for**: long-term Prometheus metrics storage with built-in lightweight visualization. |
 
-> **Sorting**: By GitHub stars (descending). Stars update in real-time via shields.io badges. Each badge links directly to the project's stargazers page.
+> **Sorting**: By GitHub_Stars (descending). GitHub_Stars update in real-time via shields.io badges. Each badge links directly to the project's stargazers page.
 
 ### Frameworks for Building Custom Systems
 
