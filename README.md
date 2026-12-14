@@ -9,6 +9,7 @@
 <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Real-Time-Operational-Dashboards?style=flat-square" alt="License" />
 <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Real-Time-Operational-Dashboards?style=flat-square" alt="Last Commit" />
 <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome" />
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 ---
 
@@ -96,6 +97,27 @@ The **Real-Time Operational Dashboards & Observability** market is estimated at 
 ## 🎯 Made for SREs, Platform Engineers, and Operations Teams
 
 Evaluating real-time dashboard and observability infrastructure. Let's make operational dashboards more **open**, **cost-predictable**, and **honestly scoped**.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Real-Time-Operational-Dashboards&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Real-Time-Operational-Dashboards&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Real-Time-Operational-Dashboards&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Real-Time-Operational-Dashboards&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to create your own curated list
+- 📢 **Sharing** with your team and network
+- 🤝 **Contributing** by adding missing tools or updating information
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing maintenance
+
+Your support helps keep this list updated and useful for the community!
 
 ---
 
